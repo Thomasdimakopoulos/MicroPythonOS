@@ -124,8 +124,6 @@ TaskManager.create_task(asyncio_repl()) # only gets started after TaskManager.st
 async def ota_rollback_cancel():
     try:
         from esp32 import Partition
-import utils.transport
-import utils.session
         Partition.mark_app_valid_cancel_rollback()
     except Exception as e:
         print("main.py: warning: could not mark this update as valid:", e)

@@ -64,8 +64,6 @@ mpos.apps.restart_launcher()
 # If we got this far without crashing, then no need to rollback the update:
 try:
     import ota.rollback
-import utils.transport
-import utils.session
     ota.rollback.cancel()
 except Exception as e:
     print("main.py: warning: could not mark this update as valid:", e)

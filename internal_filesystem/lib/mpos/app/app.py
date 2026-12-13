@@ -1,6 +1,8 @@
 import ujson
 from ..activity_navigator import ActivityNavigator
 
+import utils.transport
+import utils.session
 class App:
     def __init__(
         self,

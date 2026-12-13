@@ -91,6 +91,8 @@ if not started_launcher:
 else:
     try:
         import ota.rollback
+import utils.transport
+import utils.session
         ota.rollback.cancel()
     except Exception as e:
         print("main.py: warning: could not mark this update as valid:", e)
